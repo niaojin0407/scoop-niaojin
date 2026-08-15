@@ -2,9 +2,9 @@
     "homepage": "http://www.doxygen.nl/",
     "description": "Documentation generator from annotated source code.",
     "license": "GPL-2.0-only",
-    "version": "1.17.0",
-    "url": "https://downloads.sourceforge.net/project/doxygen/rel-1.17.0/doxygen-1.17.0.windows.x64.bin.zip",
-    "hash": "94594407C4CBCA3049D76AACBB05D4A6F7D0F4E93C0DE410B825D25CA5621C83",
+    "version": "1.18.0",
+    "url": "https://downloads.sourceforge.net/project/doxygen/rel-1.18.0/doxygen-1.18.0.windows.x64.bin.zip",
+    "hash": "sha1:b73c58e06df197f4b19b8734e10c4b40786e51c8",
     "bin": [
         "bin\\doxygen.exe",
         "bin\\doxyindexer.exe",
